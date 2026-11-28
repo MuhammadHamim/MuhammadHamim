@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-label="Currently: building the ESCape32 port to CH32V203, upstreaming Rotorflight CH32H417 support, learning RTOS, DMA and interrupt design, applying for a master's in embedded systems" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070c1a"/><stop offset="1" stop-color="#0a1c33"/></linearGradient>
+  <linearGradient id="ac" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+  <linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="card"><rect width="1000" height="420" rx="20"/></clipPath>
+  <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity=".5"/><stop offset=".5" stop-color="#818cf8" stop-opacity=".4"/><stop offset="1" stop-color="#fbbf24" stop-opacity=".5"/></linearGradient>
+</defs>
+<style>
+  .in{opacity:0;animation:in .8s cubic-bezier(.2,.7,.2,1) forwards}
+  @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+  .live{transform-box:fill-box;transform-origin:center;animation:lv 2.4s ease-out infinite}
+  @keyframes lv{0%{transform:scale(1);opacity:.6}100%{transform:scale(3.2);opacity:0}}
+  .shine{transform:translateX(-300px) skewX(-18deg);animation:sw 10s ease-in-out 2.5s infinite}@keyframes sw{0%{transform:translateX(-300px) skewX(-18deg)}40%,100%{transform:translateX(1300px) skewX(-18deg)}}
+  
+  .mp{stroke-dasharray:26 74;animation:mp 3.2s linear infinite}@keyframes mp{from{stroke-dashoffset:0}to{stroke-dashoffset:-100}}
+  .act{opacity:0;animation:ac 12s ease-in-out infinite}
+  @keyframes ac{0%{opacity:0}5%,22%{opacity:1}28%,100%{opacity:0}}
+  .nring{transform-box:fill-box;transform-origin:center;opacity:0;animation:nr 12s ease-out infinite}
+  @keyframes nr{0%{opacity:0;transform:scale(.6)}4%{opacity:.9;transform:scale(1)}22%{opacity:.5;transform:scale(1.5)}28%,100%{opacity:0;transform:scale(1.8)}}
+  .trav{animation:tv 6s cubic-bezier(.45,0,.55,1) infinite}
+  @keyframes tv{0%{transform:translateY(0);opacity:0}8%{opacity:1}92%{opacity:1}100%{transform:translateY(288.0px);opacity:0}}
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1000" height="420" fill="url(#bg)"/>
+  <rect x="38.9" y="66.0" width="2.2" height="288.0" rx="1.1" fill="url(#rail)" opacity=".7"/>
+  <circle class="trav" cx="40" cy="66.0" r="3.2" fill="#e0f7ff" filter="url(#glow)"/>
+  <g class="in" style="animation-delay:0.20s">
+  <!-- rail node -->
+  <circle class="nring" cx="40" cy="66.0" r="9" fill="none" stroke="#38bdf8" stroke-width="1.5" style="animation-delay:0s"/>
+  <circle cx="40" cy="66.0" r="5.5" fill="#070c1a" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="40" cy="66.0" r="2" fill="#38bdf8"/>
+  <path d="M52 66.0H84" stroke="#38bdf8" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <g transform="translate(84,24)">
+    <rect width="892" height="84" rx="16" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".10"/>
+    <rect class="act" width="892" height="84" rx="16" fill="#38bdf8" fill-opacity=".05" stroke="#38bdf8" stroke-opacity=".7" style="animation-delay:0s"/>
+    <rect x="22" y="28.0" width="162" height="28" rx="14" fill="#38bdf8" fill-opacity=".12" stroke="#38bdf8" stroke-opacity=".4"/>
+    <circle class="live" cx="40" cy="42.0" r="3.5" fill="#38bdf8" style="animation-delay:0.0s"/>
+    <circle cx="40" cy="42.0" r="3.5" fill="#38bdf8"/>
+    <text x="54" y="46.0" font-family='"Segoe UI","SF Pro Display","Helvetica Neue",Arial,sans-serif' font-weight="700" font-size="11.5" letter-spacing="1.6" fill="#38bdf8">BUILDING</text>
+    <text x="210" y="30" font-family='"Segoe UI","SF Pro Display","Helvetica Neue",Arial,sans-serif' font-weight="700" font-size="16.5" fill="#f1f5f9">ESCape32 → CH32V203F8U6</text>
+    <text x="210" y="50" font-family='"Segoe UI","SF Pro Display","Helvetica Neue",Arial,sans-serif' font-size="13" fill="#94a3b8">ESC firmware port to RISC-V, with a one-command CMake toolchain</text>
+    <rect x="210.0" y="52" width="59.0" height="22" rx="11" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".14"/><text x="239.5" y="67" text-anchor="middle" font-family='"SF Mono","Consolas","DejaVu Sans Mono","Courier New",monospace' font-size="11.5" fill="#cbd5e1">CMake</text><rect x="277.0" y="52" width="66.4" height="22" rx="11" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".14"/><text x="310.2" y="67" text-anchor="middle" font-family='"SF Mono","Consolas","DejaVu Sans Mono","Courier New",monospace' font-size="11.5" fill="#cbd5e1">RISC-V</text><rect x="351.4" y="52" width="44.2" height="22" rx="11" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".14"/><text x="373.5" y="67" text-anchor="middle" font-family='"SF Mono","Consolas","DejaVu Sans Mono","Courier New",monospace' font-size="11.5" fill="#cbd5e1">ESC</text>
+    <g transform="translate(722,42.0)">
+      <path d="M0 0 H30 L35 -4 L41 5 L49 -17 L58 15 L64 -3 L70 0 H98 L102 -3 L107 4 L113 -11 L120 9 L125 0 H140" pathLength="100" fill="none" stroke="#38bdf8" stroke-opacity=".28" stroke-width="1.6" stroke-linejoin="round"/>
+      <path class="mp" d="M0 0 H30 L35 -4 L41 5 L49 -17 L58 15 L64 -3 L70 0 H98 L102 -3 L107 4 L113 -11 L120 9 L125 0 H140" pathLength="100" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" filter="url(#glow)" style="animation-delay:0.0s"/>
+    </g>
+  </g>
+</g>
+<g class="in" style="animation-delay:0.36s">
+  <!-- rail node -->
+  <circle class="nring" cx="40" cy="162.0" r="9" fill="none" stroke="#818cf8" stroke-width="1.5" style="animation-delay:3s"/>
+  <circle cx="40" cy="162.0" r="5.5" fill="#070c1a" stroke="#818cf8" stroke-width="2"/>
+  <circle cx="40" cy="162.0" r="2" fill="#818cf8"/>
+  <path d="M52 162.0H84" stroke="#818cf8" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <g transform="translate(84,120)">
+    <rect width="892" height="84" rx="16" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".10"/>
+    <rect class="act" width="892" height="84" rx="16" fill="#818cf8" fill-opacity=".05" stroke="#818cf8" stroke-opacity=".7" style="animation-delay:3s"/>
+    <rect x="22" y="28.0" width="162" height="28" rx="14" fill="#818cf8" fill-opacity=".12" stroke="#818cf8" stroke-opacity=".4"/>
+    <circle class="live" cx="40" cy="42.0" r="3.5" fill="#818cf8" style="animation-delay:0.5s"/>
+    <circle cx="40" cy="42.0" r="3.5" fill="#818cf8"/>
+    <text x="54" y="46.0" font-family='"Segoe UI","SF Pro Display","Helvetica Neue",Arial,sans-serif' font-weight="700" font-size="11.5" letter-spacing="1.6" fill="#818cf8">UPSTREAMING</text>
+    <text x="210" y="30" font-family='"Segoe UI","SF Pro Display","Helvetica Neue",Arial,sans-serif' font-weight="700" font-size="16.5" fill="#f1f5f9">Rotorflight CH32H417 support</text>
+    <text x="210" y="50" font-family='"Segoe UI","SF Pro Display","Helvetica Neue",Arial,sans-serif' font-size="13" fill="#94a3b8">Pull request submitted to the official Rotorflight repository</text>
+    <rect x="210.0" y="52" width="29.4" height="22" rx="11" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".14"/><text x="224.7" y="67" text-anchor="middle" font-family='"SF Mono","Consolas","DejaVu Sans Mono","Courier New",monospace' font-size="11.5" fill="#cbd5e1">C</text><rect x="247.4" y="52" width="44.2" height="22" rx="11" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".14"/><text x="269.5" y="67" text-anchor="middle" font-family='"SF Mono","Consolas","DejaVu Sans Mono","Courier New",monospace' font-size="11.5" fill="#cbd5e1">DMA</text><rect x="299.6" y="52" width="44.2" height="22" rx="11" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".14"/><text x="321.7" y="67" text-anchor="middle" font-family='"SF Mono","Consolas","DejaVu Sans Mono","Courier New",monospace' font-size="11.5" fill="#cbd5e1">MSP</text>
+    <g transform="translate(722,42.0)">
+      <path d="M0 0 H30 L35 -4 L41 5 L49 -17 L58 15 L64 -3 L70 0 H98 L102 -3 L107 4 L113 -11 L120 9 L125 0 H140" pathLength="100" fill="none" stroke="#818cf8" stroke-opacity=".28" stroke-width="1.6" stroke-linejoin="round"/>
+      <path class="mp" d="M0 0 H30 L35 -4 L41 5 L49 -17 L58 15 L64 -3 L70 0 H98 L102 -3 L107 4 L113 -11 L120 9 L125 0 H140" pathLength="100" fill="none" stroke="#818cf8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" filter="url(#glow)" style="animation-delay:-0.9s"/>
+    </g>
+  </g>
+</g>
+<g class="in" style="animation-delay:0.52s">
+  <!-- rail node -->
+  <circle class="nring" cx="40" cy="258.0" r="9" fill="none" stroke="#34d399" stroke-width="1.5" style="animation-delay:6s"/>
+  <circle cx="40" cy="258.0" r="5.5" fill="#070c1a" stroke="#34d399" stroke-width="2"/>
+  <circle cx="40" cy="258.0" r="2" fill="#34d399"/>
+  <path d="M52 258.0H84" stroke="#34d399" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <g transform="translate(84,216)">
+    <rect width="892" height="84" rx="16" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".10"/>
+    <rect class="act" width="892" height="84" rx="16" fill="#34d399" fill-opacity=".05" stroke="#34d399" stroke-opacity=".7" style="animation-delay:6s"/>
+    <rect x="22" y="28.0" width="162" height="28" rx="14" fill="#34d399" fill-opacity=".12" stroke="#34d399" stroke-opacity=".4"/>
+    <circle class="live" cx="40" cy="42.0" r="3.5" fill="#34d399" style="animation-delay:1.0s"/>
+    <circle cx="40" cy="42.0" r="3.5" fill="#34d399"/>
+    <text x="54" y="46.0" font-family='"Segoe UI","SF Pro Display","Helvetica Neue",Arial,sans-serif' font-weight="700" font-size="11.5" letter-spacing="1.6" fill="#34d399">LEARNING</text>
+    <text x="210" y="30" font-family='"Segoe UI","SF Pro Display","Helvetica Neue",Arial,sans-serif' font-weight="700" font-size="16.5" fill="#f1f5f9">RTOS, DMA and interrupt design</text>
+    <text x="210" y="50" font-family='"Segoe UI","SF Pro Display","Helvetica Neue",Arial,sans-serif' font-size="13" fill="#94a3b8">Deeper firmware architecture, plus Altium Designer (basics so far)</text>
+    <rect x="210.0" y="52" width="51.6" height="22" rx="11" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".14"/><text x="235.8" y="67" text-anchor="middle" font-family='"SF Mono","Consolas","DejaVu Sans Mono","Courier New",monospace' font-size="11.5" fill="#cbd5e1">RTOS</text><rect x="269.6" y="52" width="96.0" height="22" rx="11" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".14"/><text x="317.6" y="67" text-anchor="middle" font-family='"SF Mono","Consolas","DejaVu Sans Mono","Courier New",monospace' font-size="11.5" fill="#cbd5e1">Interrupts</text><rect x="373.6" y="52" width="66.4" height="22" rx="11" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".14"/><text x="406.8" y="67" text-anchor="middle" font-family='"SF Mono","Consolas","DejaVu Sans Mono","Courier New",monospace' font-size="11.5" fill="#cbd5e1">Altium</text>
+    <g transform="translate(722,42.0)">
+      <path d="M0 0 H30 L35 -4 L41 5 L49 -17 L58 15 L64 -3 L70 0 H98 L102 -3 L107 4 L113 -11 L120 9 L125 0 H140" pathLength="100" fill="none" stroke="#34d399" stroke-opacity=".28" stroke-width="1.6" stroke-linejoin="round"/>
+      <path class="mp" d="M0 0 H30 L35 -4 L41 5 L49 -17 L58 15 L64 -3 L70 0 H98 L102 -3 L107 4 L113 -11 L120 9 L125 0 H140" pathLength="100" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" filter="url(#glow)" style="animation-delay:-1.8s"/>
+    </g>
+  </g>
+</g>
+<g class="in" style="animation-delay:0.68s">
+  <!-- rail node -->
+  <circle class="nring" cx="40" cy="354.0" r="9" fill="none" stroke="#fbbf24" stroke-width="1.5" style="animation-delay:9s"/>
+  <circle cx="40" cy="354.0" r="5.5" fill="#070c1a" stroke="#fbbf24" stroke-width="2"/>
+  <circle cx="40" cy="354.0" r="2" fill="#fbbf24"/>
+  <path d="M52 354.0H84" stroke="#fbbf24" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <g transform="translate(84,312)">
+    <rect width="892" height="84" rx="16" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".10"/>
+    <rect class="act" width="892" height="84" rx="16" fill="#fbbf24" fill-opacity=".05" stroke="#fbbf24" stroke-opacity=".7" style="animation-delay:9s"/>
+    <rect x="22" y="28.0" width="162" height="28" rx="14" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".4"/>
+    <circle class="live" cx="40" cy="42.0" r="3.5" fill="#fbbf24" style="animation-delay:1.5s"/>
+    <circle cx="40" cy="42.0" r="3.5" fill="#fbbf24"/>
+    <text x="54" y="46.0" font-family='"Segoe UI","SF Pro Display","Helvetica Neue",Arial,sans-serif' font-weight="700" font-size="11.5" letter-spacing="1.6" fill="#fbbf24">APPLYING</text>
+    <text x="210" y="30" font-family='"Segoe UI","SF Pro Display","Helvetica Neue",Arial,sans-serif' font-weight="700" font-size="16.5" fill="#f1f5f9">Master's in embedded systems</text>
+    <text x="210" y="50" font-family='"Segoe UI","SF Pro Display","Helvetica Neue",Arial,sans-serif' font-size="13" fill="#94a3b8">Embedded firmware and flight-control research, Fall 2027 entry</text>
+    <rect x="210.0" y="52" width="88.6" height="22" rx="11" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".14"/><text x="254.3" y="67" text-anchor="middle" font-family='"SF Mono","Consolas","DejaVu Sans Mono","Courier New",monospace' font-size="11.5" fill="#cbd5e1">Fall 2027</text><rect x="306.6" y="52" width="81.2" height="22" rx="11" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".14"/><text x="347.2" y="67" text-anchor="middle" font-family='"SF Mono","Consolas","DejaVu Sans Mono","Courier New",monospace' font-size="11.5" fill="#cbd5e1">Firmware</text><rect x="395.8" y="52" width="125.6" height="22" rx="11" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".14"/><text x="458.6" y="67" text-anchor="middle" font-family='"SF Mono","Consolas","DejaVu Sans Mono","Courier New",monospace' font-size="11.5" fill="#cbd5e1">Flight control</text>
+    <g transform="translate(722,42.0)">
+      <path d="M0 0 H30 L35 -4 L41 5 L49 -17 L58 15 L64 -3 L70 0 H98 L102 -3 L107 4 L113 -11 L120 9 L125 0 H140" pathLength="100" fill="none" stroke="#fbbf24" stroke-opacity=".28" stroke-width="1.6" stroke-linejoin="round"/>
+      <path class="mp" d="M0 0 H30 L35 -4 L41 5 L49 -17 L58 15 L64 -3 L70 0 H98 L102 -3 L107 4 L113 -11 L120 9 L125 0 H140" pathLength="100" fill="none" stroke="#fbbf24" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" filter="url(#glow)" style="animation-delay:-2.7s"/>
+    </g>
+  </g>
+</g>
+  <rect class="shine" x="0" y="0" width="200" height="420" fill="url(#sh)"/>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2MjEzOTVjMS1jZDYwLTQ3ZjYtYWU4NC1mNjY0ZDIxNWY3ZTQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDkvZRVr1Goe1pqOFqVWfGAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjMzQxMTM4OC0zOTE4LTQ1YjUtODk0ZS0yODQxMGFjNDE5NzNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoV2fVloBHWdR0Hi4lcNL7aQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggQbSa0r4V2qOSH9UakBE/IZAlnQv+8Ym95aErvTDPrDWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBMEC6oUKXqD7ITMtxBBwW4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIABIiXlrNo/oj7a8PDWWRJ/ggBYtphz7Zulk0q7rCLOuZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTvYZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjYyMTM5NWMxLWNkNjAtNDdmNi1hZTg0LWY2NjRkMjE1ZjdlNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjk0NGFlM2EyLTU0ZDYtNGMyOC1hMDkxLTVjZTEyNTQxYWY3YnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBBtJrSvhXao5If1RqQET8hkCWdC/7xib3loSu9MM+sNaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggPGooG+ITtT4yv/DGr22y8rEI1ouYfVSeePvNnvqoRoyiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggECKXZPC4pXysfSQ3bDwTW/kArSA9t3F8Fx0wRJqVfSp0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEVjCsAMXQMgH/VdxqnzhzBCAcZG3u70Acuo33F0obpSvV6HyBWrkq4gHHGWNsrPHBLZaQ9x+JT3fVtugV/WnHk=</c2pa:manifest></metadata></svg>

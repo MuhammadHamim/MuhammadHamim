@@ -157,9 +157,9 @@ Porting the **ESCape32** ESC firmware from ARM/libopencm3 to **CH32V203F8U6** (R
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-0b132b?style=for-the-badge&logo=gmail&logoColor=22d3ee)](mailto:YOUR_EMAIL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@YOUR_CHANNEL)
+[![Email](https://img.shields.io/badge/Email-0b132b?style=for-the-badge&logo=gmail&logoColor=22d3ee)](mailto:muhammadhamim.me@outlook.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadhamim01)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@Botronixbd)
 [![Facebook](https://img.shields.io/badge/Botronix-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/botronix)
 
 <sub>Open to: embedded firmware collaboration · open-source RISC-V ports · master's research in embedded / flight-control systems</sub>

@@ -1,6 +1,6 @@
 <!--
-SETUP: this README.md and the assets/ folder go in a PUBLIC repo named exactly like your GitHub MuhammadHamim
-(github.com/MuhammadHamim/MuhammadHamim). Replace every YOUR_MuhammadHamim below.
+SETUP: this README.md and the assets/ folder go in a PUBLIC repo named exactly like your GitHub username
+(github.com/MuhammadHamim/MuhammadHamim).
 -->
 
 <div align="center">
@@ -12,7 +12,7 @@ SETUP: this README.md and the assets/ folder go in a PUBLIC repo named exactly l
 ![Location](https://img.shields.io/badge/Nanjing-China-0b1730?style=flat-square&labelColor=38bdf8&color=0b1730)
 ![Role](https://img.shields.io/badge/Firmware_Intern-WCH-0b1730?style=flat-square&labelColor=818cf8&color=0b1730)
 ![Goal](https://img.shields.io/badge/Goal-Independent_Embedded_Engineer-0b1730?style=flat-square&labelColor=4ade80&color=0b1730)
-![Views](https://komarev.com/ghpvc/?MuhammadHamim=YOUR_MuhammadHamim&style=flat-square&color=0b1730&labelColor=a78bfa&label=Profile+views)
+![Views](https://komarev.com/ghpvc/?username=MuhammadHamim&style=flat-square&color=0b1730&labelColor=a78bfa&label=Profile+views)
 
 <sub>
 <a href="#about">About</a> &nbsp;·&nbsp;
@@ -74,10 +74,10 @@ flowchart LR
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?MuhammadHamim=YOUR_MuhammadHamim&show_icons=true&hide_border=true&bg_color=0b1220&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&count_private=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?MuhammadHamim=YOUR_MuhammadHamim&layout=compact&hide_border=true&bg_color=0b1220&title_color=38bdf8&text_color=cbd5e1&langs_count=6" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MuhammadHamim&show_icons=true&hide_border=true&bg_color=0b1220&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&count_private=true" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadHamim&layout=compact&hide_border=true&bg_color=0b1220&title_color=38bdf8&text_color=cbd5e1&langs_count=6" alt="Top languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_MuhammadHamim&hide_border=true&background=0b1220&ring=38bdf8&fire=818cf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=94a3b8" alt="Streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=MuhammadHamim&hide_border=true&background=0b1220&ring=38bdf8&fire=818cf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=94a3b8" alt="Streak"/>
 
 </div>
 

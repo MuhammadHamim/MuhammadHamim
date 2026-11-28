@@ -1,18 +1,18 @@
 <!--
-SETUP: this README.md and the assets/ folder go in a PUBLIC repo named exactly like your GitHub username
+SETUP: this README.md and the assets/ folder go in a PUBLIC repo named exactly like your GitHub MuhammadHamim
 (github.com/MuhammadHamim/MuhammadHamim). Replace every YOUR_MuhammadHamim below.
 -->
 
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Muhammad Hamim, Embedded Firmware Engineer"/>
+<img src="assets/header.svg" width="100%" alt="Muhammad Hamim, Embedded Firmware Engineer, intern at WCH, applying for a master's related to embedded systems, Fall 2027."/>
 
 <br/>
 
 ![Location](https://img.shields.io/badge/Nanjing-China-0b1730?style=flat-square&labelColor=38bdf8&color=0b1730)
 ![Role](https://img.shields.io/badge/Firmware_Intern-WCH-0b1730?style=flat-square&labelColor=818cf8&color=0b1730)
 ![Goal](https://img.shields.io/badge/Goal-Independent_Embedded_Engineer-0b1730?style=flat-square&labelColor=4ade80&color=0b1730)
-![Views](https://komarev.com/ghpvc/?username=YOUR_MuhammadHamim&style=flat-square&color=0b1730&labelColor=a78bfa&label=Profile+views)
+![Views](https://komarev.com/ghpvc/?MuhammadHamim=YOUR_MuhammadHamim&style=flat-square&color=0b1730&labelColor=a78bfa&label=Profile+views)
 
 <sub>
 <a href="#about">About</a> &nbsp;·&nbsp;
@@ -29,13 +29,13 @@ SETUP: this README.md and the assets/ folder go in a PUBLIC repo named exactly l
 
 ## About
 
-<img src="assets/about.svg" width="100%" alt="About: final-year Electronics and Information Engineering student at NJUPT, from Bangladesh, and firmware intern at WCH working with RISC-V microcontrollers. Focus: MCU bring-up, real-time control, flight controllers, ESC design. Approach: fix the first error only, measure before guessing, write down what worked. Next: master's in embedded systems, then independent embedded systems engineer."/>
+<img src="assets/about.svg" width="100%" alt="About: final-year Electronics and Information Engineering student at NJUPT, from Bangladesh, and Product Development Engineer Intern at WCH working with RISC-V microcontrollers. Focus: MCU bring-up, real-time control, flight controllers, ESC design. Approach: understand the project and codebase, build an existing target, understand and map my target's resources, add it to the build system, bring up resources by priority while fixing errors, then bench test and upstream. Next: a master's related to embedded systems, then independent embedded systems engineer."/>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Currently
 
-<img src="assets/currently.svg" width="100%" alt="Currently: building the ESCape32 port to CH32V203F8U6, upstreaming Rotorflight CH32H417 support, learning RTOS, DMA and interrupt design, applying for a master's in embedded systems for Fall 2027."/>
+<img src="assets/currently.svg" width="100%" alt="Currently: building the ESCape32 port to CH32V203F8U6, upstreaming Rotorflight CH32H417 support, learning RTOS, DMA and interrupt design, applying for a master's related to embedded systems for Fall 2027."/>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -49,16 +49,17 @@ SETUP: this README.md and the assets/ folder go in a PUBLIC repo named exactly l
 
 ```mermaid
 flowchart LR
-    A[Read SDK and<br/>reference port] --> B[Make it build<br/>first error only]
-    B --> C[Bring-up<br/>clock, GPIO, USB, UART]
-    C --> D[Peripherals<br/>timer, DMA, ADC, SPI]
-    D --> E[Bench test]
-    E --> F[Fly / run it]
-    F --> G[Clean up and upstream]
-    E -. bug .-> B
-    F -. bug .-> C
+    A[Understand the project<br/>how it works, codebase,<br/>architecture] --> B[Build an existing<br/>target, learn the<br/>build system]
+    B --> C[Understand my target<br/>map its resources]
+    C --> D[Add target to build<br/>system and toolchain<br/>errors expected]
+    D --> E[Bring up resources<br/>by priority]
+    E --> F[Build and fix errors]
+    F --> G[Bench test]
+    G --> H[Upstream]
+    F -. next resource .-> E
+    G -. bug .-> F
     classDef n fill:#0b1730,stroke:#38bdf8,color:#e2e8f0;
-    class A,B,C,D,E,F,G n;
+    class A,B,C,D,E,F,G,H n;
 ```
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -73,8 +74,8 @@ flowchart LR
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_MuhammadHamim&show_icons=true&hide_border=true&bg_color=0b1220&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&count_private=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_MuhammadHamim&layout=compact&hide_border=true&bg_color=0b1220&title_color=38bdf8&text_color=cbd5e1&langs_count=6" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?MuhammadHamim=YOUR_MuhammadHamim&show_icons=true&hide_border=true&bg_color=0b1220&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&count_private=true" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?MuhammadHamim=YOUR_MuhammadHamim&layout=compact&hide_border=true&bg_color=0b1220&title_color=38bdf8&text_color=cbd5e1&langs_count=6" alt="Top languages"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_MuhammadHamim&hide_border=true&background=0b1220&ring=38bdf8&fire=818cf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=94a3b8" alt="Streak"/>
 

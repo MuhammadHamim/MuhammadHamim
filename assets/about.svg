@@ -37,7 +37,7 @@
 
   <g class="in" style="animation-delay:.1s">
     <text class="p" x="36" y="52">Final-year <tspan class="b">Electronics &amp; Information Engineering</tspan> student at <tspan class="b">NJUPT</tspan>, from Bangladesh.</text>
-    <text class="p" x="36" y="78">Currently a <tspan class="b">Product Development Engineer Intern</tspan> @ <tspan class="b">WCH</tspan>,</text>
+    <text class="p" x="36" y="78">Currently <tspan class="b">Product Development Engineer Intern</tspan> @ <tspan class="b">WCH</tspan>,</text>
     <text class="p" x="36" y="104">working hands-on with <tspan class="b">RISC-V</tspan> microcontrollers.</text>
     <text class="p" x="36" y="140">I work where silicon meets software: clocks, DMA, timers, USB,</text>
     <text class="p" x="36" y="166">linker scripts, and the bugs that live between them.</text>
